@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital IT Services | Soluzioni Digitali & IT</title>
+
+  <meta name="description" content="Servizi IT professionali, grafica digitale e siti web moderni">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --primary: #00d4ff;
+      --secondary: #007bff;
+      --bg: #0b0f1a;
+      --glass: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(circle at top, #1b2b4a, var(--bg) 65%);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 24px;
+    }
+
+    /* ANIMAZIONI */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    section, header {
+      animation: fadeUp 1s ease both;
+    }
+
+    section:nth-of-type(2) { animation-delay: .2s; }
+    section:nth-of-type(3) { animation-delay: .4s; }
+
+    /* HEADER */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 90px;
+    }
+
+    .logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 22px;
+      color: #081018;
+      box-shadow: 0 0 25px rgba(0,212,255,.45);
+    }
+
+    header span {
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    /* HERO */
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 58px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      max-width: 800px;
+      font-size: 18px;
+      line-height: 1.9;
+      color: #d0d6e0;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 34px;
+      padding: 16px 38px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #081018;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .cta:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 50px rgba(0,212,255,.5);
+    }
+
+    /* SEZIONI */
+    section {
+      margin-top: 120px;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 40px;
+      border-left: 4px solid var(--primary);
+      padding-left: 16px;
+    }
+
+    /* SERVIZI */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--glass);
+      padding: 36px 30px;
+      border-radius: 22px;
+      backdrop-filter: blur(14px);
+      transition: transform .35s ease, box-shadow .35s ease;
+      position: relative;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 22px;
+      background: linear-gradient(135deg, transparent, rgba(0,212,255,.15));
+      opacity: 0;
+      transition: opacity .3s ease;
+    }
+
+    .card:hover::after {
+      opacity: 1;
+    }
+
+    .card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 30px 70px rgba(0,0,0,.5);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 21px;
+    }
+
+    .card p {
+      color: #d4dae3;
+      line-height: 1.7;
+    }
+
+    /* CONTATTI */
+    .contact {
+      max-width: 720px;
+      background: rgba(0,0,0,.45);
+      padding: 42px;
+      border-radius: 24px;
+    }
+
+    .contact p {
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+
+    .contact a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 150px;
+      text-align: center;
+      font-size: 14px;
+      color: #8c94a5;
+    }
+
+    @media (max-width: 600px) {
+      header span {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main>
+
+  <header>
+    <div class="logo">IT</div>
+    <span>Digital IT Services</span>
+  </header>
+
+  <section class="hero">
+    <h1>Soluzioni <span>Digitali</span> & IT</h1>
+    <p>
+      Servizi IT professionali, grafica digitale e sviluppo di siti web moderni.
+      Soluzioni affidabili, veloci e curate nei minimi dettagli.
+    </p>
+    <a href="#contatti" class="cta">Contattami</a>
+  </section>
+
+  <section>
+    <h2>Servizi</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Grafica Digitale</h3>
+        <p>Branding, loghi e contenuti grafici moderni e professionali.</p>
+      </div>
+      <div class="card">
+        <h3>Siti Web</h3>
+        <p>Siti web responsive, veloci e ottimizzati per ogni dispositivo.</p>
+      </div>
+      <div class="card">
+        <h3>Supporto IT</h3>
+        <p>Assistenza tecnica, configurazioni e supporto informatico.</p>
+      </div>
+      <div class="card">
+        <h3>Soluzioni Digitali</h3>
+        <p>Servizi IT personalizzati per far crescere la tua attività.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <div class="contact">
+      <p>📞 <strong>342 184 6005</strong></p>
+      <p>✉️ <a href="mailto:umairfarid10@outlook.it">umairfarid10@outlook.it</a></p>
+      <p>💬 <a href="https://wa.me/393421846005" target="_blank">Scrivimi su WhatsApp</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 – Digital IT Services
+  </footer>
+
+</main>
+
+</body>
+</html>
